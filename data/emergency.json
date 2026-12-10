@@ -1,0 +1,67 @@
+[
+  {
+    "category": "National Emergency",
+    "name": "National Emergency Service (Police, Fire, Ambulance)",
+    "phone": "999"
+  },
+  {
+    "category": "National Emergency",
+    "name": "Women & Children Helpline",
+    "phone": "109"
+  },
+  {
+    "category": "Police Control",
+    "name": "DMP Control Room (Dhaka Metropolitan Police)",
+    "phone": "+880255101090"
+  },
+  {
+    "category": "Police Control",
+    "name": "DMP Traffic Help Desk",
+    "phone": "+8801713398357"
+  },
+  {
+    "category": "Local Thana (Dhaka)",
+    "name": "Mirpur Model Police Station (OC)",
+    "phone": "+8801320041242"
+  },
+  {
+    "category": "Local Thana (Dhaka)",
+    "name": "Pallabi Police Station (OC)",
+    "phone": "+8801320041284"
+  },
+  {
+    "category": "Local Thana (Dhaka)",
+    "name": "Vatara Police Station (Bashundhara / Jamuna)",
+    "phone": "+8801320041145"
+  },
+  {
+    "category": "Local Thana (Dhaka)",
+    "name": "Uttara West Police Station (Zam Zam Tower)",
+    "phone": "+8801320041187"
+  },
+  {
+    "category": "RAB (Rapid Action Battalion)",
+    "name": "RAB Headquarters Control Room",
+    "phone": "+8801777720029"
+  },
+  {
+    "category": "RAB (Rapid Action Battalion)",
+    "name": "RAB-1 (Uttara / Airport / Bashundhara)",
+    "phone": "+8801777710199"
+  },
+  {
+    "category": "RAB (Rapid Action Battalion)",
+    "name": "RAB-4 (Mirpur / Kazipara / Agargaon)",
+    "phone": "+8801777710499"
+  },
+  {
+    "category": "Highway Police",
+    "name": "Highway Police Headquarters Control Room",
+    "phone": "+88029354321"
+  },
+  {
+    "category": "Highway Police",
+    "name": "Highway Police Emergency Desk",
+    "phone": "+8801320182598"
+  }
+]
